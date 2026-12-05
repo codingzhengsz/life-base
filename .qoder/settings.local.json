@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -E '^## \\\\[' log.md log-archive.md 2>/dev/null | tail -5)",
+      "Bash(grep -n '^## \\\\[' log.md | tail -5)",
+      "Bash(find raw/ -type f -exec ls -lh {} \\\\; 2>/dev/null | awk '{print $5, $9}')"
+    ]
+  }
+}
