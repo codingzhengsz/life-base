@@ -1,0 +1,9 @@
+{
+  "obsidian-composer-theme@@composer--EnableIndentationGuidLine": true,
+  "obsidian-composer-theme@@composer--EnableFilenameLineFeed": false,
+  "obsidian-composer-theme@@composer--DisableRainbowTree": false,
+  "obsidian-composer-theme@@folder-text-opacity-setting": 1,
+  "obsidian-composer-theme@@folder-sub-bg-opacity-setting": 0.04,
+  "obsidian-composer-theme@@folder-bg-opacity-setting": 0.08,
+  "obsidian-composer-theme@@folder-sub-text-opacity-setting": 1
+}
