@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "6091337055654a1b",
+        "id": "0e97ca9730dae145",
         "type": "tabs",
         "children": [
           {
-            "id": "798c83ef8054096d",
+            "id": "12c07620bbfb3885",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -95,7 +95,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "AGENTS.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -114,7 +113,6 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "AGENTS.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -157,7 +155,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "AGENTS.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -184,8 +181,11 @@
       "bases:Create new base": false
     }
   },
-  "active": "5f53ffa9b5a3a508",
+  "active": "12c07620bbfb3885",
   "lastOpenFiles": [
+    "raw/读书笔记/控糖革命/2_葡萄糖峰值的危害.md",
+    "raw/读书笔记/控糖革命/1_葡萄糖.md",
+    "AGENTS.md",
     "raw/读书笔记/控糖革命",
     "raw/收藏/心理学/行为心理学/最小消耗原则.md"
   ]
